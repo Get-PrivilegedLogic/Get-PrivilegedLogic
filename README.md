@@ -1,70 +1,36 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Get-PrivilegedLogic/Get-PrivilegedLogic/main/privilegedlogic_banner.png" alt="PrivilegedLogic Banner" />
+  <img src="banner.png" alt="Terminal window running Get-PrivilegedLogic -Automate: sessions secured, credentials vaulted, audit trail logged" />
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/CyberArk-Expert-blue?style=flat-square&logo=cyberark&logoColor=white" />
-  <img src="https://img.shields.io/badge/PowerShell-Automation-5391FE?style=flat-square&logo=powershell&logoColor=white" />
-  <img src="https://img.shields.io/badge/Power_BI-Dashboards-F2C811?style=flat-square&logo=powerbi&logoColor=black" />
-  <img src="https://img.shields.io/badge/Azure-Enthusiast-0078D4?style=flat-square&logo=microsoftazure&logoColor=white" />
-  <img src="https://img.shields.io/badge/Windows_Server-20+_Years-0078D6?style=flat-square&logo=windows&logoColor=white" />
-</p>
+I secure privileged access and automate the work around it. I have spent more than 20 years in IT, most recently with CyberArk, PowerShell and Power BI, plus AWS and Terraform on my own time.
+
+I don't click what I can script, and I build dashboards that scare execs (in a good way).
+
+My day job involves other people's credentials, so none of that work is here. That is rather the point of the job. These are the things I can show you:
+
+## Projects
+
+**[Secrets Vending Machine](https://github.com/Get-PrivilegedLogic/terraform-aws-secrets-vending-machine)**: insert request, receive AWS credentials that expire in 15 minutes. Callers are authenticated with IAM, each set of credentials is limited to one S3 prefix, and every request is logged. This was a one-time build that I don't maintain, but the design is worth a look.
+<br>`Terraform` `Python` `Lambda` `API Gateway` `STS`
+
+**[Cloud Resume](https://github.com/Get-PrivilegedLogic/Cloud-Resume)**: a serverless resume site that deploys itself. It is a lot of infrastructure for one page, which was the exercise. The repo has the architecture diagram and a write-up of what I learned.
+<br>`S3` `CloudFront` `Lambda` `DynamoDB` `GitHub Actions`
+
+**[Sleuthwork](https://github.com/Get-PrivilegedLogic/Sleuthwork)**: a daily murder mystery you solve with a logic grid. [Play it here](https://sleuthwork.app). It is the only place I approve of unauthorized access.
+<br>`React` `TypeScript` `Vite` `AWS` `GitHub Actions`
+
+**[Openframe Studios Capstone](https://github.com/Get-PrivilegedLogic/Openframe-Studios-Capstone)**: a simulated company network with a firewall, separate VLANs and a site-to-site VPN into AWS. Built for my degree in network operations and security.
+<br>`GNS3` `VyOS` `VLANs` `IPsec` `AWS VPC`
+
+## What I work with
+
+| Area | Tools |
+|---|---|
+| Privileged access | CyberArk, Active Directory, AWS IAM |
+| Automation | PowerShell, Python, Terraform, GitHub Actions |
+| Reporting | Power BI |
+| Platforms | Windows Server, AWS |
 
 ---
 
-# 👋 Welcome to `Get-PrivilegedLogic -Automate`
-
-I engineer secure automation. From privileged access to dashboards, I simplify complexity so humans can stop doing repetitive nonsense.
-
----
-
-### 🧠 Who Am I?
-- 🛠 20+ years in infrastructure, automation, and cyber defense  
-- 🔐 CyberArk SME — vault it or lose it  
-- ⚙️ PowerShell addict — I don’t click what I can script  
-- 📊 Power BI artist — I make metrics meaningful  
-- 🤖 Security automation is my jam  
-
----
-
-### 🔧 What I Build
-- **PowerShell tools** to eliminate manual effort  
-- **CyberArk integrations** to reduce risk  
-- **Power BI dashboards** execs actually use  
-- Plus the occasional dev-tool rant in commit messages  
-
----
-
-### 🛠 Tech I Trust
-`CyberArk` • `PowerShell` • `Power BI` • `AWS` • `Windows Server` • `Active Directory`
-
-### 🧪 Featured Project
-
-[🔗 Web Starter Kit](https://github.com/Get-PrivilegedLogic/web-starter-kit)  
-A minimal HTML/CSS/JS dev playground with live reload and zero setup.
-
-
----
-
-### ☕ Fuel the Logic
-
-If I’ve saved you from a security incident or just saved your sanity...  
-[Buy me a coffee](https://www.buymeacoffee.com/LogsAndSarcasm) so I can keep automating the chaos 🔐⚙️☕
-
-<p align="center">
-  <a href="https://www.buymeacoffee.com/LogsAndSarcasm" target="_blank">
-    <img src="https://img.shields.io/badge/Buy_Me_A_Coffee-support_this_repo-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black" alt="Buy Me A Coffee Badge" />
-  </a>
-</p>
-
----
-
-### 📄 License
-
-This project is licensed under the [MIT License](LICENSE).  
-Feel free to use, modify, and repurpose — just give credit where it’s due.
-
----
-
-> `Get-PrivilegedLogic -Automate`  
-> Because “it works” isn’t the same as “it’s secure.”
+Because "it works" isn't the same as "it's secure."
