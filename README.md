@@ -19,7 +19,7 @@ My day job involves other people's credentials, so none of that work is here. Th
 **[Sleuthwork](https://github.com/Get-PrivilegedLogic/Sleuthwork)**: a daily murder mystery you solve with a logic grid. [Play it here](https://sleuthwork.app). It is the only place I approve of unauthorized access.
 <br>`React` `TypeScript` `Vite` `AWS` `GitHub Actions`
 
-**[Openframe Studios Capstone](https://github.com/Get-PrivilegedLogic/Openframe-Studios-Capstone)**: a simulated company network with a firewall, separate VLANs and a site-to-site VPN into AWS. Built for my degree in network operations and security.
+**[Openframe Studios Capstone](https://github.com/Get-PrivilegedLogic/Openframe-Studios-Capstone)**: a simulated company network with a firewall, separate VLANs and a site-to-site VPN into AWS. Built for my degree in cloud and network engineering.
 <br>`GNS3` `VyOS` `VLANs` `IPsec` `AWS VPC`
 
 ## What I work with
