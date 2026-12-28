@@ -2,7 +2,7 @@
   <img src="banner.png" alt="Terminal window running Get-PrivilegedLogic -Automate: sessions secured, credentials vaulted, audit trail logged" />
 </p>
 
-I secure privileged access and automate the work around it. I have spent more than 20 years in IT, most recently with CyberArk, PowerShell and Power BI, plus AWS and Terraform on my own time.
+I secure privileged access and automate the work around it. I have spent more than 20 years in IT, most recently with CyberArk, Conjur, Ansible and PowerShell, plus AWS and Terraform on my own time.
 
 I don't click what I can script, and I build dashboards that scare execs (in a good way).
 
@@ -27,9 +27,10 @@ My day job involves other people's credentials, so none of that work is here. Th
 | Area | Tools |
 |---|---|
 | Privileged access | CyberArk, Active Directory, AWS IAM |
-| Automation | PowerShell, Python, Terraform, GitHub Actions |
-| Reporting | Power BI |
-| Platforms | Windows Server, AWS |
+| Secrets management | CyberArk Conjur, AWS STS |
+| Automation | Ansible, PowerShell, Python, Terraform, GitHub Actions |
+| Reporting | CyberArk REST API |
+| Platforms | Windows Server, AWS, Kubernetes, OpenShift |
 
 ---
 
